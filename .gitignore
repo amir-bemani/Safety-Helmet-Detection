@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Local testing files
+test_local.bat
